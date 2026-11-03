@@ -2,6 +2,10 @@
 [![Continuos Integration](https://github.com/Skycoder42/dart_pre_commit/actions/workflows/ci.yaml/badge.svg)](https://github.com/Skycoder42/dart_pre_commit/actions/workflows/ci.yaml)
 [![Pub Version](https://img.shields.io/pub/v/dart_pre_commit)](https://pub.dev/packages/dart_pre_commit)
 
+> **Discontinued**
+>
+> This package has been discontinued and will receive no further updates. If you are in need of a replacement, checkout https://pub.dev/packages/dart_test_tools#git-hooks
+
 A small collection of pre commit hooks to format and lint dart code
 
 ## Table of Contents
